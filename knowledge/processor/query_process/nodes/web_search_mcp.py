@@ -32,10 +32,10 @@ class WebSearchMcpNode(BaseNode):
             self.logger.error(f"web_search_mcp 调用失败，降级为空结果: {e}")
             web_search_docs = []
 
-        print(web_search_docs)
-        print("\n")
-        print("\n")
-        print("\n")
+        # print(web_search_docs)
+        # print("\n")
+        # print("\n")
+        # print("\n")
 
         # 4.更新State返回结果
         return {

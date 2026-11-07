@@ -158,7 +158,7 @@ class RrfNode(BaseNode):
         #排序
         data_result: List[Tuple[str, float]] = [(rrf_doc.get(chunk_id), score) for chunk_id, score in rrf_scores.items() or []]
         data_result_sorted: List[Tuple[str, float]] = sorted(data_result, key=lambda x: x[1], reverse=True)
-        print(data_result_sorted)
+        # print(data_result_sorted)
 
         rrf_chunks = data_result_sorted[:rrf_max_results] if rrf_max_results else data_result_sorted
         return rrf_chunks

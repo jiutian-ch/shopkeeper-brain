@@ -126,7 +126,7 @@ class RerankNode(BaseNode):
         try:
             bge_m3_rerank_client = AIClients.get_bge_m3_rerank_client()
             reranker_scores = bge_m3_rerank_client.compute_score(pairs, normalize=True)
-            print(reranker_scores)
+            # print(reranker_scores)
 
             # 将分数合并到doc对象中
             doc_merge_score_list: list[dict] = [{**doc, "score": score} for doc, score in
@@ -134,7 +134,7 @@ class RerankNode(BaseNode):
 
             # 对文档进行排序，按照score倒数排序
             doc_sorted_list = sorted(doc_merge_score_list, key=lambda x: x["score"], reverse=True)
-            print(doc_sorted_list)
+            # print(doc_sorted_list)
             # 返回结果
             return doc_sorted_list
 
