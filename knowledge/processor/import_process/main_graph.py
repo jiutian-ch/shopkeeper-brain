@@ -121,7 +121,10 @@ def run_import_graph(import_file_path: str, file_dir: str) ->dict:
 # ================================================================== #
 
 if __name__ == "__main__":
-    import_file_path = "D:\\Code\\shopkeeper_brain_file\\doc\\万用表RS-12的使用.pdf"
+
+    # import_file_path = "D:\Code\shopkeeper_brain_file\doc\hak180产品安全手册.pdf"
+    import_file_path = "D:\Code\shopkeeper_brain_file\doc\H3C LA2608室内无线网关 用户手册-6W100-整本手册.pdf"
+    # import_file_path = "D:\\Code\\shopkeeper_brain_file\\doc\\万用表RS-12的使用.pdf"
     file_dir = "D:\\Code\\shopkeeper_brain_file\\tmp_dir"
 
     #运行导入流程
