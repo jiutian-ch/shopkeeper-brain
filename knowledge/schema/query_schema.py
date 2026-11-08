@@ -23,3 +23,18 @@ class StreamSubmitResponse(BaseModel):
     message: str
     session_id: str
     task_id: str
+
+class HistoryItem(BaseModel):
+    """会话历史项模型"""
+    id: str = Field("", alias="_id")
+    session_id: str = ""
+    role: str = ""
+    text: str = ""
+    rewritten_query: str = ""
+    item_names: list[str] = Field(default_factory=list)
+    ts: Optional[float] = None
+
+class HistoryResponse(BaseModel):
+    """会话历史响应模型"""
+    session_id: str
+    items: list[HistoryItem]
