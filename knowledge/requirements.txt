@@ -15,3 +15,6 @@ pymongo
 #所以应该先安装requirements.txt中的依赖，然后再单独装从官网安装pytorch。
 mineru[all]
 openai-agents
+# 评估相关（eval/eval.py 与远端 embedding 工具）
+ragas==0.4.4
+requests
